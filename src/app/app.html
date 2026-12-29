@@ -2,24 +2,33 @@
 
 <div class="flex min-h-screen flex-col">
     <nav class="bg-gray-200">
-    <div class="grid grid-cols-[1fr_auto_1fr] items-center p-4">
+    <div class="grid grid-cols-[1fr_auto_1fr] items-center py-6">
       <a>Patric</a>
 
-      <div class="flex gap-6">
+      <div class="flex gap-10 text-xl">
         <a
           routerLink="/"  
+          routerLinkActive="bg-gray-300"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="rounded-lg px-4 py-2 transition-colors hover:bg-gray-300"
         >Home</a>
         
         <a
           routerLink="/projects"
-        >Project</a>
+          routerLinkActive="bg-gray-300"
+          class="rounded-lg px-4 py-2 transition-colors hover:bg-gray-300"
+        >Projects</a>
 
         <a
           routerLink="/skill"
+          routerLinkActive="bg-gray-300"
+          class="rounded-lg px-4 py-2 transition-colors hover:bg-gray-300"
         >Skills</a>
 
         <a
           routerLink="/about"
+          routerLinkActive="bg-gray-300"
+          class="rounded-lg px-4 py-2 transition-colors hover:bg-gray-300"
         >About</a>
       </div>
     </div>
