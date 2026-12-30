@@ -1,1 +1,24 @@
-<p>projects works!</p>
+<section class="mx-auto grid max-w-5xl grid-cols-2 gap-8 p-8">
+  @for (project of projects; track project.title) {
+    <article class="overflow-hidden rounded-xl border border-gray-200 shadow-sm">
+      <a [href]="project.url" target="_blank" rel="noopener">
+        < img
+          [src]="project.image"
+          [alt]="'Screenshot of ' + project.title"
+          class="aspect-video w-full object-cover transition-opacity hover:opacity-80"
+        />
+      </a>
+
+      <div class="flex flex-col gap-3 p-6">
+        <h2 class="text-2xl font-bold">{{ project.title }}</h2>
+        <p class="text-gray-600">{{ project.description }}</p>
+
+        <div class="flex flex-wrap gap-2">
+          @for (tech of project.stack; track tech) {
+            <span class="rounded-md bg-gray-200 px-3 py-1 text-sm">{{ tech }}</span>
+          }
+        </div>
+      </div>
+    </article>
+  }
+</section>
